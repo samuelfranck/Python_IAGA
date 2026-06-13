@@ -1,4 +1,7 @@
 print("Olá Mundo!!!")
 
-for i in range(6):
+i = 6
+
+while i > 1:
     print("Olá Mundo!!!")
+    i -= 1
